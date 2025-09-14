@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "AbhishekRaut"
+  site-url: "https://Abhishek0104.github.io/AbhishekRaut"
+  description: "Website"
+  repo-branch: main
+  repo-url: "https://github.com/Abhishek0104/AbhishekRaut"
